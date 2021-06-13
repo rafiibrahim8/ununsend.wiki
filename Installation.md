@@ -1,3 +1,10 @@
+Before installing Ununsend you make sure you have:
+```
+1. Python>=3.6
+2. Pip=>19.0
+```
+Installed on your system.
+
 You can install Ununsend in two ways.
 If you have git installed in your system, you can open a terminal/command prompt and enter:
 ```sh
