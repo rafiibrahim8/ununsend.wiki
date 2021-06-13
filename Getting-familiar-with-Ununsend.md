@@ -41,6 +41,6 @@ Visiting the link will authenticate the browser and the link will be invalid for
 
 This is helpful when you want to access your messages on another device over the home network.
 
-`-c, --configure` before Ununsend can show you unsent messages, you have to configure it first. You can configure it using this argument. We will be talking about it on the next page.
+`-c, --configure` before Ununsend can show you unsent messages, you have to configure it first. You can configure it using this argument. We will be talking about it on the [next page](https://github.com/rafiibrahim8/ununsend/wiki/Configuring-Ununsend).
 
 `-p PORT, --port PORT` you can specify the port on which the web server will run. By default, it will run on port 5000. You can choose a port between 1025 and 65535.
