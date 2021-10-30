@@ -1,3 +1,3 @@
 Ununsent simulates a browser to Facebook. When someone sends a message, it stores it in a local database along with the message-id (a unique string assigned by Facebook for each message). When that message gets unsent Ununsend looks at the message-id and notifies the user about the unsent. For that reason, ***Ununsend should be kept running in the background for viewing the unsent messages***. 
 
-To save space on user device messages more than 3 days old are deleted automatically. Unfortunately, the current version does not provide an easy way to change this time. But I will do it in a future version In-Shaa-Allah.
+To save space on user device messages more than 3 days old are deleted automatically by default. You can change time using `ununsend -c`.
